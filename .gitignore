@@ -1,0 +1,14 @@
+# Ignore dataset
+ADReSS-IS2020-train-*/
+ADReSS-IS2020-test-*/
+
+# Ignore audio files
+*.wav
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
